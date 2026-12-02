@@ -1,16 +1,18 @@
 {
   "status": "partial",
-  "last_attempt_at": "2026-12-01T09:23:16.337071+00:00",
-  "last_success_at": "2026-12-01T09:23:16.212299+00:00",
-  "refreshed_count": 41,
+  "last_attempt_at": "2026-12-02T16:05:26.685999+00:00",
+  "last_success_at": "2026-12-02T16:05:26.553833+00:00",
+  "refreshed_count": 39,
   "failed_suburbs": [
-    "Coburg",
-    "Collingwood",
-    "Laverton",
-    "Main Ridge",
-    "Malvern",
-    "Prahran",
-    "Richmond"
+    "Clayton",
+    "Clayton South",
+    "Gladstone Park",
+    "Hallam",
+    "Hampton East",
+    "Mornington",
+    "Mount Evelyn",
+    "Southbank",
+    "St Kilda"
   ],
   "message": "Some locations could not refresh. Previous data was retained where available."
 }
