@@ -1,16 +1,17 @@
 {
   "status": "partial",
-  "last_attempt_at": "2026-12-05T02:24:08.960151+00:00",
-  "last_success_at": "2026-12-05T02:24:08.811283+00:00",
-  "refreshed_count": 41,
+  "last_attempt_at": "2026-12-06T01:37:10.573581+00:00",
+  "last_success_at": "2026-12-06T01:37:10.485103+00:00",
+  "refreshed_count": 40,
   "failed_suburbs": [
+    "Collingwood",
+    "Dandenong North",
     "Docklands",
-    "Elsternwick",
-    "Eltham",
-    "Mornington",
-    "Mount Evelyn",
-    "Narre Warren",
-    "Williamstown"
+    "Melbourne CBD",
+    "Moonee Ponds",
+    "Moorabbin",
+    "South Melbourne",
+    "South Wharf"
   ],
   "message": "Some locations could not refresh. Previous data was retained where available."
 }
