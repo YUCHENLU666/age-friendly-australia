@@ -1,17 +1,18 @@
 {
   "status": "partial",
-  "last_attempt_at": "2026-12-06T01:37:10.573581+00:00",
-  "last_success_at": "2026-12-06T01:37:10.485103+00:00",
-  "refreshed_count": 40,
+  "last_attempt_at": "2026-12-07T01:53:24.605937+00:00",
+  "last_success_at": "2026-12-07T01:53:24.494012+00:00",
+  "refreshed_count": 39,
   "failed_suburbs": [
-    "Collingwood",
     "Dandenong North",
     "Docklands",
-    "Melbourne CBD",
+    "Elsternwick",
     "Moonee Ponds",
     "Moorabbin",
-    "South Melbourne",
-    "South Wharf"
+    "Mornington",
+    "St Kilda Road",
+    "St Kilda West",
+    "Williamstown"
   ],
   "message": "Some locations could not refresh. Previous data was retained where available."
 }
