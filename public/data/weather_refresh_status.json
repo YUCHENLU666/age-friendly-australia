@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "last_attempt_at": "2026-12-08T06:47:28.433718+00:00",
-  "last_success_at": "2026-12-08T06:47:28.312721+00:00",
-  "refreshed_count": 39,
+  "last_attempt_at": "2026-12-09T04:42:38.484972+00:00",
+  "last_success_at": "2026-12-09T04:42:38.373065+00:00",
+  "refreshed_count": 40,
   "failed_suburbs": [
     "Collingwood",
     "Dandenong North",
@@ -10,9 +10,8 @@
     "Malvern",
     "Melbourne CBD",
     "Moonee Ponds",
-    "South Melbourne",
-    "South Wharf",
-    "Southbank"
+    "Ringwood East",
+    "South Melbourne"
   ],
   "message": "Some locations could not refresh. Previous data was retained where available."
 }
