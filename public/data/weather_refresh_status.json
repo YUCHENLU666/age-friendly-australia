@@ -1,17 +1,18 @@
 {
   "status": "partial",
-  "last_attempt_at": "2026-12-09T04:42:38.484972+00:00",
-  "last_success_at": "2026-12-09T04:42:38.373065+00:00",
-  "refreshed_count": 40,
+  "last_attempt_at": "2026-12-10T08:53:08.856711+00:00",
+  "last_success_at": "2026-12-10T08:53:08.743723+00:00",
+  "refreshed_count": 39,
   "failed_suburbs": [
-    "Collingwood",
-    "Dandenong North",
-    "Docklands",
-    "Malvern",
-    "Melbourne CBD",
-    "Moonee Ponds",
-    "Ringwood East",
-    "South Melbourne"
+    "Clayton",
+    "Clayton South",
+    "Coburg",
+    "Hallam",
+    "Hampton East",
+    "Narre Warren",
+    "Newport",
+    "Richmond",
+    "Ringwood East"
   ],
   "message": "Some locations could not refresh. Previous data was retained where available."
 }
