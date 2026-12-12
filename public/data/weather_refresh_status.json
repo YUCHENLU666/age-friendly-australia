@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "last_attempt_at": "2026-12-11T10:10:42.057388+00:00",
-  "last_success_at": "2026-12-11T10:10:41.907512+00:00",
+  "last_attempt_at": "2026-12-12T10:36:00.977051+00:00",
+  "last_success_at": "2026-12-12T10:36:00.860294+00:00",
   "refreshed_count": 38,
   "failed_suburbs": [
     "Carlton North",
     "Clayton",
     "Clayton South",
-    "Frankston",
     "Gladstone Park",
     "Hallam",
+    "Mornington",
     "Mount Evelyn",
-    "Narre Warren",
-    "Newport",
-    "St Kilda Road"
+    "Ringwood East",
+    "South Melbourne",
+    "St Kilda"
   ],
   "message": "Some locations could not refresh. Previous data was retained where available."
 }
