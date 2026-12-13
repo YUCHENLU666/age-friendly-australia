@@ -1,19 +1,8 @@
 {
-  "status": "partial",
-  "last_attempt_at": "2026-12-12T10:36:00.977051+00:00",
-  "last_success_at": "2026-12-12T10:36:00.860294+00:00",
-  "refreshed_count": 38,
-  "failed_suburbs": [
-    "Carlton North",
-    "Clayton",
-    "Clayton South",
-    "Gladstone Park",
-    "Hallam",
-    "Mornington",
-    "Mount Evelyn",
-    "Ringwood East",
-    "South Melbourne",
-    "St Kilda"
-  ],
-  "message": "Some locations could not refresh. Previous data was retained where available."
+  "status": "ok",
+  "last_attempt_at": "2026-12-13T08:25:15.525859+00:00",
+  "last_success_at": "2026-12-13T08:25:15.432906+00:00",
+  "refreshed_count": 48,
+  "failed_suburbs": [],
+  "message": "Weather and air quality updated successfully."
 }
