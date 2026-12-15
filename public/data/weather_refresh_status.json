@@ -1,18 +1,8 @@
 {
-  "status": "partial",
-  "last_attempt_at": "2026-12-14T09:01:56.788633+00:00",
-  "last_success_at": "2026-12-14T09:01:56.639874+00:00",
-  "refreshed_count": 39,
-  "failed_suburbs": [
-    "Collingwood",
-    "Dandenong North",
-    "Docklands",
-    "Malvern",
-    "Melbourne CBD",
-    "Moonee Ponds",
-    "South Melbourne",
-    "South Wharf",
-    "Southbank"
-  ],
-  "message": "Some locations could not refresh. Previous data was retained where available."
+  "status": "ok",
+  "last_attempt_at": "2026-12-15T14:56:18.216232+00:00",
+  "last_success_at": "2026-12-15T14:56:18.123063+00:00",
+  "refreshed_count": 48,
+  "failed_suburbs": [],
+  "message": "Weather and air quality updated successfully."
 }
