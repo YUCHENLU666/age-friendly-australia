@@ -1,8 +1,17 @@
 {
-  "status": "ok",
-  "last_attempt_at": "2026-12-15T14:56:18.216232+00:00",
-  "last_success_at": "2026-12-15T14:56:18.123063+00:00",
-  "refreshed_count": 48,
-  "failed_suburbs": [],
-  "message": "Weather and air quality updated successfully."
+  "status": "partial",
+  "last_attempt_at": "2026-12-16T09:15:09.567900+00:00",
+  "last_success_at": "2026-12-16T09:15:09.486035+00:00",
+  "refreshed_count": 40,
+  "failed_suburbs": [
+    "Clayton",
+    "Clayton South",
+    "Coburg",
+    "Hampton East",
+    "Hawthorn",
+    "Laverton",
+    "Newport",
+    "Prahran"
+  ],
+  "message": "Some locations could not refresh. Previous data was retained where available."
 }
