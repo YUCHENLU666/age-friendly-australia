@@ -1,18 +1,17 @@
 {
   "status": "partial",
-  "last_attempt_at": "2026-12-17T01:28:49.764323+00:00",
-  "last_success_at": "2026-12-17T01:28:49.641449+00:00",
-  "refreshed_count": 39,
+  "last_attempt_at": "2026-12-17T23:32:13.603926+00:00",
+  "last_success_at": "2026-12-17T23:32:13.455084+00:00",
+  "refreshed_count": 40,
   "failed_suburbs": [
-    "Elsternwick",
-    "Eltham",
-    "Fitzroy North",
-    "Moorabbin",
-    "Mooroolbark",
-    "Mornington",
-    "Southbank",
-    "St Kilda",
-    "St Kilda East"
+    "Clayton South",
+    "Coburg",
+    "Collingwood",
+    "Hawthorn",
+    "Laverton",
+    "Noble Park",
+    "North Melbourne",
+    "Northcote"
   ],
   "message": "Some locations could not refresh. Previous data was retained where available."
 }
