@@ -1,17 +1,18 @@
 {
   "status": "partial",
-  "last_attempt_at": "2026-12-17T23:32:13.603926+00:00",
-  "last_success_at": "2026-12-17T23:32:13.455084+00:00",
-  "refreshed_count": 40,
+  "last_attempt_at": "2026-12-18T23:34:14.719577+00:00",
+  "last_success_at": "2026-12-18T23:34:14.632715+00:00",
+  "refreshed_count": 39,
   "failed_suburbs": [
     "Clayton South",
     "Coburg",
     "Collingwood",
-    "Hawthorn",
-    "Laverton",
-    "Noble Park",
-    "North Melbourne",
-    "Northcote"
+    "Gladstone Park",
+    "Hallam",
+    "Hampton East",
+    "Mount Evelyn",
+    "Narre Warren",
+    "Southbank"
   ],
   "message": "Some locations could not refresh. Previous data was retained where available."
 }
