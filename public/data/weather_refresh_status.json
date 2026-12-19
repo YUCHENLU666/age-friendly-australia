@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "last_attempt_at": "2026-12-18T23:34:14.719577+00:00",
-  "last_success_at": "2026-12-18T23:34:14.632715+00:00",
+  "last_attempt_at": "2026-12-19T22:57:37.119447+00:00",
+  "last_success_at": "2026-12-19T22:57:36.970463+00:00",
   "refreshed_count": 39,
   "failed_suburbs": [
-    "Clayton South",
     "Coburg",
     "Collingwood",
-    "Gladstone Park",
-    "Hallam",
-    "Hampton East",
-    "Mount Evelyn",
-    "Narre Warren",
-    "Southbank"
+    "Dandenong North",
+    "Laverton",
+    "Main Ridge",
+    "Malvern",
+    "Richmond",
+    "Ringwood East",
+    "South Melbourne"
   ],
   "message": "Some locations could not refresh. Previous data was retained where available."
 }
