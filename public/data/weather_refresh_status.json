@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "last_attempt_at": "2026-12-19T22:57:37.119447+00:00",
-  "last_success_at": "2026-12-19T22:57:36.970463+00:00",
+  "last_attempt_at": "2026-12-20T23:16:28.183838+00:00",
+  "last_success_at": "2026-12-20T23:16:28.057107+00:00",
   "refreshed_count": 39,
   "failed_suburbs": [
-    "Coburg",
-    "Collingwood",
     "Dandenong North",
-    "Laverton",
-    "Main Ridge",
-    "Malvern",
-    "Richmond",
-    "Ringwood East",
-    "South Melbourne"
+    "Docklands",
+    "Elsternwick",
+    "Moonee Ponds",
+    "Moorabbin",
+    "Mooroolbark",
+    "St Kilda",
+    "St Kilda East",
+    "St Kilda Road"
   ],
   "message": "Some locations could not refresh. Previous data was retained where available."
 }
