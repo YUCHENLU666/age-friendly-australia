@@ -1,18 +1,8 @@
 {
-  "status": "partial",
-  "last_attempt_at": "2026-12-20T23:16:28.183838+00:00",
-  "last_success_at": "2026-12-20T23:16:28.057107+00:00",
-  "refreshed_count": 39,
-  "failed_suburbs": [
-    "Dandenong North",
-    "Docklands",
-    "Elsternwick",
-    "Moonee Ponds",
-    "Moorabbin",
-    "Mooroolbark",
-    "St Kilda",
-    "St Kilda East",
-    "St Kilda Road"
-  ],
-  "message": "Some locations could not refresh. Previous data was retained where available."
+  "status": "ok",
+  "last_attempt_at": "2026-12-22T01:59:57.574065+00:00",
+  "last_success_at": "2026-12-22T01:59:57.480054+00:00",
+  "refreshed_count": 48,
+  "failed_suburbs": [],
+  "message": "Weather and air quality updated successfully."
 }
