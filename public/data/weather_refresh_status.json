@@ -1,15 +1,18 @@
 {
   "status": "partial",
-  "last_attempt_at": "2026-12-23T00:20:25.557016+00:00",
-  "last_success_at": "2026-12-23T00:20:25.450733+00:00",
-  "refreshed_count": 42,
+  "last_attempt_at": "2026-12-24T00:07:32.870187+00:00",
+  "last_success_at": "2026-12-24T00:07:32.758128+00:00",
+  "refreshed_count": 39,
   "failed_suburbs": [
     "Coburg",
     "Collingwood",
     "Dandenong North",
-    "Laverton",
-    "Main Ridge",
-    "North Melbourne"
+    "Hallam",
+    "Hampton East",
+    "Melbourne CBD",
+    "Richmond",
+    "Ringwood East",
+    "South Melbourne"
   ],
   "message": "Some locations could not refresh. Previous data was retained where available."
 }
