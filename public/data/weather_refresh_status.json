@@ -1,17 +1,18 @@
 {
   "status": "partial",
-  "last_attempt_at": "2026-12-25T00:07:00.137809+00:00",
-  "last_success_at": "2026-12-25T00:07:00.051371+00:00",
-  "refreshed_count": 40,
+  "last_attempt_at": "2026-12-25T23:51:55.779908+00:00",
+  "last_success_at": "2026-12-25T23:51:55.635213+00:00",
+  "refreshed_count": 39,
   "failed_suburbs": [
-    "Clayton",
-    "Clayton South",
-    "Footscray",
-    "Moorabbin",
-    "Mooroolbark",
-    "South Wharf",
-    "Southbank",
-    "St Kilda"
+    "Coburg",
+    "Collingwood",
+    "Dandenong North",
+    "Main Ridge",
+    "Malvern",
+    "Melbourne CBD",
+    "Richmond",
+    "Ringwood East",
+    "South Melbourne"
   ],
   "message": "Some locations could not refresh. Previous data was retained where available."
 }
