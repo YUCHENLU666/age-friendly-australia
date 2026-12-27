@@ -1,16 +1,8 @@
 {
-  "status": "partial",
-  "last_attempt_at": "2026-12-26T23:33:11.006657+00:00",
-  "last_success_at": "2026-12-26T23:33:10.867663+00:00",
-  "refreshed_count": 41,
-  "failed_suburbs": [
-    "Clayton South",
-    "Coburg",
-    "Hawthorn",
-    "Laverton",
-    "Main Ridge",
-    "Noble Park",
-    "North Melbourne"
-  ],
-  "message": "Some locations could not refresh. Previous data was retained where available."
+  "status": "ok",
+  "last_attempt_at": "2026-12-27T23:33:50.741855+00:00",
+  "last_success_at": "2026-12-27T23:33:50.649568+00:00",
+  "refreshed_count": 48,
+  "failed_suburbs": [],
+  "message": "Weather and air quality updated successfully."
 }
