@@ -1,18 +1,8 @@
 {
-  "status": "partial",
-  "last_attempt_at": "2026-12-31T01:03:28.014958+00:00",
-  "last_success_at": "2026-12-31T01:03:27.865858+00:00",
-  "refreshed_count": 39,
-  "failed_suburbs": [
-    "Clayton",
-    "Clayton South",
-    "Gladstone Park",
-    "Hallam",
-    "Mooroolbark",
-    "Mornington",
-    "South Melbourne",
-    "South Wharf",
-    "Southbank"
-  ],
-  "message": "Some locations could not refresh. Previous data was retained where available."
+  "status": "ok",
+  "last_attempt_at": "2027-01-01T01:16:17.042522+00:00",
+  "last_success_at": "2027-01-01T01:16:16.949444+00:00",
+  "refreshed_count": 48,
+  "failed_suburbs": [],
+  "message": "Weather and air quality updated successfully."
 }
