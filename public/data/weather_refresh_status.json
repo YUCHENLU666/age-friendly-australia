@@ -1,8 +1,18 @@
 {
-  "status": "ok",
-  "last_attempt_at": "2027-01-01T01:16:17.042522+00:00",
-  "last_success_at": "2027-01-01T01:16:16.949444+00:00",
-  "refreshed_count": 48,
-  "failed_suburbs": [],
-  "message": "Weather and air quality updated successfully."
+  "status": "partial",
+  "last_attempt_at": "2027-01-02T01:12:52.183982+00:00",
+  "last_success_at": "2027-01-02T01:12:52.035676+00:00",
+  "refreshed_count": 39,
+  "failed_suburbs": [
+    "Coburg",
+    "Collingwood",
+    "Dandenong North",
+    "Main Ridge",
+    "Malvern",
+    "Melbourne CBD",
+    "Richmond",
+    "Ringwood East",
+    "South Melbourne"
+  ],
+  "message": "Some locations could not refresh. Previous data was retained where available."
 }
